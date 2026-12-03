@@ -1,0 +1,9 @@
+# Visual Studio and MSBuild output
+.vs/
+**/bin/
+**/obj/
+
+# User-specific Visual Studio files
+*.user
+*.suo
+
